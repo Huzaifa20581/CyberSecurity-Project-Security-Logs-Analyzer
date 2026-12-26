@@ -4,7 +4,7 @@ This repository is our project about Logs Analyser with GUI for subject CyberSec
 By M.Huzaifa
 -working prototype
 
-By Anas Yaqoob (GITHUB ACCOUNT BLOCK, HENCE THIS ACCOUNT WAS USED FOR PROJECT)
+By Anas Yaqoob (ORIGINAL GITHUB ACCOUNT BLOCKED, HENCE NEW ACCOUNT WAS USED FOR PROJECT)
 -Schema
 -Dataset for testing
 -Evidence of working
